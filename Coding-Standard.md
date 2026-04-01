@@ -26,6 +26,10 @@
 * Formatting: Use C# editor config to enforce standards in Visual Studio/VS Code
 * Best Practices: Prefer var for implicit types, use StringBuilder for heavy string manipulation, and use string.IsNullOrEmpty for string checks
 * Asynchronous Code: Prefer async/await over synchronous calls, and avoid using .Result or .Wait() to prevent deadlocks
+* Project structures
+  * Layer-based
+  * Clean architecture
+  * Hexagonal architecture
 * References
   * https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
   * https://www.dofactory.com/csharp-coding-standards
