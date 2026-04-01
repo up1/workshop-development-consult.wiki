@@ -17,3 +17,15 @@
 * References
   * https://google.github.io/styleguide/javaguide.html
   * https://www.oracle.com/java/technologies/javase/codeconventions-programmingpractices.html
+
+## C# Coding Standards (.NET)
+* Naming Conventions: 
+  * Use PascalCase for namespaces, classes, methods, and public properties
+  * Use camelCase for local variables and method arguments
+  * Private fields often start with a lowercase letter or an underscore (e.g., _myField)
+* Formatting: Use C# editor config to enforce standards in Visual Studio/VS Code
+* Best Practices: Prefer var for implicit types, use StringBuilder for heavy string manipulation, and use string.IsNullOrEmpty for string checks
+* Asynchronous Code: Prefer async/await over synchronous calls, and avoid using .Result or .Wait() to prevent deadlocks
+* References
+  * https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
+  * https://www.dofactory.com/csharp-coding-standards
