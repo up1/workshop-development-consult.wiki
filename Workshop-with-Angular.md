@@ -12,3 +12,9 @@ $ng add angular-eslint
 $ng lint
 $ng lint --fix
 ```
+
+## 2. Test and coverage
+```
+$ng test --watch=false
+$ng test --watch=false --code-coverage
+```
