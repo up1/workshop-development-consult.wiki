@@ -29,3 +29,12 @@
 * References
   * https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
   * https://www.dofactory.com/csharp-coding-standards
+
+## Angular Coding Standards (2025 Updates) 
+* Modern Structure: Use Standalone Components instead of NgModules for better tree-shaking and less boilerplate
+* Reactivity: Embrace Angular Signals for efficient, fine-grained change detection over Zone.js
+* Naming: Use kebab-case for file names (e.g., user-profile.component.ts) and match them to the class name in PascalCase
+* Structure: Feature-based modularity: group by features (/features/user/) rather than by file type (e.g., /components/, /services/)
+* Typescript: Avoid using the any type to maintain type safety
+* References
+  * https://angular.dev/style-guide
