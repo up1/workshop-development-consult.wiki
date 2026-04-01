@@ -20,8 +20,10 @@ $ng test --watch=false --coverage
 ```
 
 ## 3. SonarQube
+
+Install sonar-scanner
 ```
-$
+$npm install --save-dev sonar-scanner
 ```
 
 Create file `sonar-project.properties` in root project
