@@ -38,3 +38,4 @@
 * Typescript: Avoid using the any type to maintain type safety
 * References
   * https://angular.dev/style-guide
+  * https://angular.dev/ai/develop-with-ai
