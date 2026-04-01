@@ -43,3 +43,9 @@
 * References
   * https://angular.dev/style-guide
   * https://angular.dev/ai/develop-with-ai
+
+## List of tools
+* Global: SonarQube, [snyk](https://docs.snyk.io/developer-tools/snyk-cli/getting-started-with-the-snyk-cli)
+* Java: Checkstyle, PMD
+* C#: StyleCop.Analyzers, Roslyn Analyzers
+* Angular: ESLint, Prettier, and Angular CLI linting
