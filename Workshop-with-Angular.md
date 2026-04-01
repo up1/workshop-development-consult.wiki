@@ -42,3 +42,15 @@ sonar.test.inclusions=**/*.spec.ts
 sonar.javascript.coverage.reportPaths=coverage/demo01/clover.xml
 
 ```
+
+package.json
+```
+"scripts": {
+    "sonar": "sonar-scanner",
+...
+```
+
+Run
+```
+$npm run sonar
+```
